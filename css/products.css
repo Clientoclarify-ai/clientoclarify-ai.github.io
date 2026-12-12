@@ -1,0 +1,232 @@
+.section-heading {
+    max-width: 700px;
+}
+
+.eyebrow,
+.card-kicker {
+    color: var(--primary);
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .09em;
+}
+
+.eyebrow {
+    display: inline-block;
+    padding: .45rem .9rem;
+    border: 1px solid rgba(8, 62, 129, .18);
+    border-radius: 50rem;
+    background: #fff;
+}
+
+.capability-card,
+.use-case-card {
+    padding: 2rem;
+    border: 1px solid #e8edf5;
+    border-radius: 1rem;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(20, 24, 62, .05);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.capability-card:hover,
+.use-case-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(20, 24, 62, .1);
+}
+
+.capability-icon,
+.use-case-icon {
+    display: flex;
+    width: 3.25rem;
+    height: 3.25rem;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    border-radius: .9rem;
+    background: #edf5ff;
+    color: var(--primary);
+    font-size: 1.35rem;
+}
+
+.capability-card .card-kicker,
+.use-case-card .card-kicker {
+    display: block;
+    margin-bottom: .75rem;
+}
+
+.capability-card h3,
+.use-case-card h3,
+.use-case-copy h3 {
+    color: var(--dark);
+    font-size: 1.35rem;
+    line-height: 1.35;
+    margin-bottom: .8rem;
+}
+
+.capability-card p,
+.use-case-card p,
+.use-case-copy p {
+    color: #647084;
+    line-height: 1.7;
+}
+
+.capability-card a {
+    display: inline-block;
+    margin-top: .5rem;
+    text-decoration: none;
+}
+
+.capability-card a:hover {
+    text-decoration: underline;
+}
+
+.use-case-feature {
+    overflow: hidden;
+    border: 1px solid #e8edf5;
+    border-radius: 1rem;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(20, 24, 62, .05);
+}
+
+.use-case-copy {
+    padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.use-case-copy .card-kicker {
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.check-list {
+    padding: 0;
+    margin: 1.25rem 0 0;
+    color: #39465b;
+    list-style: none;
+}
+
+.check-list li {
+    position: relative;
+    padding-left: 1.6rem;
+    margin-top: .7rem;
+    line-height: 1.5;
+}
+
+.check-list li::before {
+    position: absolute;
+    left: 0;
+    color: #16835d;
+    content: "\f00c";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+}
+
+.flow-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    background: #f4f7fe;
+}
+
+.flow-label {
+    margin-bottom: 1.5rem;
+    color: #657187;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .09em;
+}
+
+.lineage-flow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+}
+
+.flow-step {
+    display: flex;
+    min-width: 0;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.1rem .75rem;
+    border: 1px solid #e2e8f2;
+    border-radius: .85rem;
+    background: #fff;
+    text-align: center;
+}
+
+.flow-step-primary {
+    border-color: var(--primary);
+    box-shadow: 0 8px 20px rgba(8, 62, 129, .12);
+}
+
+.flow-icon {
+    display: flex;
+    width: 2.5rem;
+    height: 2.5rem;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: .7rem;
+    border-radius: 50%;
+    background: #edf5ff;
+    color: var(--primary);
+}
+
+.flow-step strong {
+    color: var(--dark);
+    font-size: .9rem;
+}
+
+.flow-step small {
+    margin-top: .35rem;
+    color: #657187;
+    font-size: .72rem;
+}
+
+.flow-connector {
+    flex: 0 0 auto;
+    color: #8b97aa;
+    font-size: .8rem;
+}
+
+.lineage-note {
+    margin-top: 1.25rem;
+    color: #46546a;
+    font-size: .85rem;
+}
+
+.use-case-outcome {
+    padding-top: 1rem;
+    border-top: 1px solid #e8edf5;
+    font-size: .92rem;
+}
+
+.use-case-disclaimer {
+    color: #6b7483;
+    font-size: .85rem;
+}
+
+@media (max-width: 575.98px) {
+    .capability-card,
+    .use-case-card {
+        padding: 1.5rem;
+    }
+
+    .lineage-flow {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .flow-connector {
+        align-self: center;
+        transform: rotate(90deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .capability-card,
+    .use-case-card {
+        transition: none;
+    }
+}
