@@ -565,6 +565,19 @@ h6 {
     line-height: 1.2;
 }
 
+body.home-page {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body.home-page h1,
+body.home-page h2,
+body.home-page h3,
+body.home-page h4,
+body.home-page h5,
+body.home-page h6 {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
 p {
     line-height: 1.75;
 }
