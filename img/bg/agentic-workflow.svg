@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <!-- Original illustration dedicated to the public domain under CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/ -->
+  <title id="title">From reactive software to agentic AI</title>
+  <desc id="desc">A dark blue illustration contrasts manual dashboards and task panels with an AI agent that carries out a goal and delivers completed work.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#08142c"/>
+      <stop offset="1" stop-color="#030817"/>
+    </linearGradient>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#1b2b4d" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#101c37" stop-opacity=".96"/>
+    </linearGradient>
+    <linearGradient id="blue-purple">
+      <stop stop-color="#65baff"/>
+      <stop offset="1" stop-color="#bb82ff"/>
+    </linearGradient>
+    <linearGradient id="divider" x2="0" y2="1">
+      <stop stop-color="#466dff" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#54baff"/>
+      <stop offset=".55" stop-color="#8a6cff"/>
+      <stop offset="1" stop-color="#755aff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="agent-glow">
+      <stop stop-color="#435bff" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#435bff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .muted { fill: #aab8d2; }
+      .bright { fill: #f3f6ff; }
+      .card { fill: url(#panel); stroke: #34476e; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="620" rx="26" fill="url(#background)"/>
+  <circle cx="1010" cy="350" r="290" fill="#253bff" opacity=".06"/>
+  <path d="M585 0v620" stroke="url(#divider)" stroke-width="3" filter="url(#soft-glow)"/>
+
+  <g>
+    <rect x="42" y="34" width="216" height="34" rx="17" fill="#1c2a48" stroke="#394a70"/>
+    <circle cx="62" cy="51" r="4" fill="#8294bb"/>
+    <text x="76" y="56" fill="#b9c5df" font-size="13" font-weight="700" letter-spacing="1.5">REACTIVE SAAS TOOLS</text>
+    <text x="42" y="111" class="bright" font-size="32" font-weight="750">You click. You navigate.</text>
+    <text x="42" y="150" class="bright" font-size="32" font-weight="750">You do.</text>
+    <text x="42" y="178" class="muted" font-size="17">Tools wait for you at every step.</text>
+
+    <rect x="42" y="204" width="235" height="350" rx="16" class="card"/>
+    <circle cx="64" cy="229" r="5" fill="#71a7ff"/>
+    <text x="80" y="235" class="bright" font-size="18" font-weight="650">Dashboard</text>
+    <rect x="60" y="251" width="198" height="118" rx="10" fill="#0c1730" stroke="#293b60"/>
+    <text x="76" y="276" class="muted" font-size="13">Overview</text>
+    <path d="M77 338h164M77 315h164M77 292h164" stroke="#233553" stroke-width="1"/>
+    <path d="m81 329 28-17 23 8 30-29 25 12 38-28" fill="none" stroke="#6b9bff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="225" cy="275" r="3" fill="#7285a9"/>
+    <rect x="60" y="386" width="198" height="66" rx="10" fill="#0c1730" stroke="#293b60"/>
+    <text x="76" y="411" class="muted" font-size="13">Project progress</text>
+    <text x="76" y="438" class="bright" font-size="22" font-weight="700">23%</text>
+    <rect x="135" y="426" width="105" height="7" rx="4" fill="#283858"/>
+    <rect x="135" y="426" width="26" height="7" rx="4" fill="#5a8bff"/>
+    <rect x="60" y="468" width="198" height="66" rx="10" fill="#0c1730" stroke="#293b60"/>
+    <text x="76" y="493" class="muted" font-size="13">Reports</text>
+    <path d="M79 520h20v-12H79zm30 0h20v-22h-20zm30 0h20v-34h-20zm30 0h20v-19h-20z" fill="#567fca" opacity=".8"/>
+    <path d="M216 505h23m-23 9h18m-18 9h21" stroke="#7186ad" stroke-width="3" stroke-linecap="round"/>
+
+    <rect x="297" y="226" width="250" height="169" rx="16" class="card"/>
+    <text x="319" y="257" class="bright" font-size="18" font-weight="650">Tasks</text>
+    <circle cx="514" cy="249" r="3" fill="#7185aa"/>
+    <circle cx="525" cy="249" r="3" fill="#7185aa"/>
+    <path d="M320 284h15v15h-15z" rx="3" fill="none" stroke="#6ca4ff" stroke-width="2"/>
+    <path d="m324 291 4 4 7-8" fill="none" stroke="#83b1ff" stroke-width="2"/>
+    <text x="346" y="297" class="muted" font-size="15">Create project plan</text>
+    <path d="M320 319h15v15h-15z" rx="3" fill="none" stroke="#6ca4ff" stroke-width="2"/>
+    <path d="m324 326 4 4 7-8" fill="none" stroke="#83b1ff" stroke-width="2"/>
+    <text x="346" y="332" class="muted" font-size="15">Assign tasks</text>
+    <path d="M320 354h15v15h-15z" rx="3" fill="none" stroke="#6ca4ff" stroke-width="2"/>
+    <path d="m324 361 4 4 7-8" fill="none" stroke="#83b1ff" stroke-width="2"/>
+    <text x="346" y="367" class="muted" font-size="15">Update timeline</text>
+
+    <rect x="297" y="413" width="250" height="141" rx="16" class="card"/>
+    <text x="319" y="444" class="bright" font-size="18" font-weight="650">Inbox</text>
+    <rect x="319" y="460" width="206" height="34" rx="8" fill="#0c1730"/>
+    <circle cx="337" cy="477" r="7" fill="#4a6290"/>
+    <path d="M351 473h112m-112 8h83" stroke="#516587" stroke-width="3" stroke-linecap="round"/>
+    <rect x="319" y="504" width="206" height="34" rx="8" fill="#0c1730"/>
+    <circle cx="337" cy="521" r="7" fill="#4a6290"/>
+    <path d="M351 517h112m-112 8h72" stroke="#516587" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <rect x="627" y="34" width="158" height="34" rx="17" fill="#161c42" stroke="#7565ff"/>
+    <circle cx="647" cy="51" r="4" fill="#a88aff"/>
+    <text x="661" y="56" fill="#d0c4ff" font-size="13" font-weight="700" letter-spacing="1.5">AGENTIC AI</text>
+    <text x="627" y="111" class="bright" font-size="32" font-weight="750">You set the goal.</text>
+    <text x="627" y="151" fill="url(#blue-purple)" font-size="34" font-weight="750">AI gets it done.</text>
+    <text x="627" y="178" class="muted" font-size="16">The system plans, acts, and delivers.</text>
+
+    <rect x="627" y="199" width="531" height="86" rx="16" fill="#111b39" stroke="url(#blue-purple)" stroke-width="2" filter="url(#soft-glow)"/>
+    <text x="650" y="226" fill="#aab8d2" font-size="13" font-weight="700" letter-spacing="1.4">YOUR GOAL</text>
+    <text x="650" y="260" class="bright" font-size="22" font-weight="650">Launch product by June</text>
+    <circle cx="1115" cy="242" r="18" fill="none" stroke="#94aaff" stroke-width="3"/>
+    <circle cx="1115" cy="242" r="9" fill="none" stroke="#94aaff" stroke-width="3"/>
+    <circle cx="1115" cy="242" r="3" fill="#d4ddff"/>
+    <path d="m1118 238 17-17m-11 0h11v11" fill="none" stroke="#a9b5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path d="M891 286v32" fill="none" stroke="#547bff" stroke-width="3"/>
+    <circle cx="891" cy="318" r="5" fill="#76a4ff"/>
+    <path d="M891 318c-20 19-33 42-38 69" fill="none" stroke="#5c83ff" stroke-width="3"/>
+    <path d="M891 318c22 36 31 75 29 111" fill="none" stroke="#5c83ff" stroke-width="3"/>
+    <path d="M891 318c-7 83-9 141-5 188" fill="none" stroke="#5c83ff" stroke-width="3"/>
+    <path d="M891 318c17 104 22 183 15 265" fill="none" stroke="#5c83ff" stroke-width="3"/>
+
+    <circle cx="833" cy="418" r="105" fill="url(#agent-glow)"/>
+    <circle cx="833" cy="418" r="60" fill="#111d49" stroke="url(#blue-purple)" stroke-width="3" filter="url(#soft-glow)"/>
+    <rect x="806" y="397" width="54" height="39" rx="13" fill="#dce8ff"/>
+    <rect x="812" y="403" width="42" height="27" rx="9" fill="#182956"/>
+    <circle cx="825" cy="416" r="4" fill="#70c8ff"/>
+    <circle cx="841" cy="416" r="4" fill="#70c8ff"/>
+    <path d="M833 397v-8m-7 48v6m14-6v6" stroke="#c7d7ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="m856 388 3-8 3 8 8 3-8 3-3 8-3-8-8-3z" fill="#c1a6ff"/>
+    <text x="833" y="458" text-anchor="middle" fill="#e4ebff" font-size="13" font-weight="700" letter-spacing="1.2">AI AGENT</text>
+
+    <g>
+      <rect x="929" y="319" width="229" height="60" rx="13" class="card"/>
+      <rect x="945" y="333" width="31" height="31" rx="8" fill="#233d7b"/>
+      <path d="M953 340h15v16h-15zm3 4h9m-9 4h9m-9 4h6" fill="none" stroke="#bcd5ff" stroke-width="2" stroke-linecap="round"/>
+      <text x="987" y="344" class="bright" font-size="15" font-weight="650">Tasks created</text>
+      <text x="987" y="364" class="muted" font-size="12">Subtasks assigned</text>
+      <circle cx="1138" cy="349" r="10" fill="#153f50" stroke="#39c6d7" stroke-width="2"/>
+      <path d="m1133 349 4 4 7-8" fill="none" stroke="#7cf0ed" stroke-width="2"/>
+    </g>
+    <g>
+      <rect x="929" y="393" width="229" height="60" rx="13" class="card"/>
+      <rect x="945" y="407" width="31" height="31" rx="8" fill="#233d7b"/>
+      <path d="m951 416 9 7 10-7m-19 0v14h19v-14" fill="none" stroke="#bcd5ff" stroke-width="2" stroke-linejoin="round"/>
+      <text x="987" y="418" class="bright" font-size="15" font-weight="650">Emails sent</text>
+      <text x="987" y="438" class="muted" font-size="12">Stakeholders updated</text>
+      <circle cx="1138" cy="423" r="10" fill="#153f50" stroke="#39c6d7" stroke-width="2"/>
+      <path d="m1133 423 4 4 7-8" fill="none" stroke="#7cf0ed" stroke-width="2"/>
+    </g>
+    <g>
+      <rect x="929" y="467" width="229" height="60" rx="13" class="card"/>
+      <rect x="945" y="481" width="31" height="31" rx="8" fill="#233d7b"/>
+      <rect x="951" y="487" width="19" height="19" rx="3" fill="none" stroke="#bcd5ff" stroke-width="2"/>
+      <path d="M951 493h19m-14-9v7m9-7v7" stroke="#bcd5ff" stroke-width="2" stroke-linecap="round"/>
+      <text x="987" y="492" class="bright" font-size="15" font-weight="650">Schedule managed</text>
+      <text x="987" y="512" class="muted" font-size="12">Deadlines on track</text>
+      <circle cx="1138" cy="497" r="10" fill="#153f50" stroke="#39c6d7" stroke-width="2"/>
+      <path d="m1133 497 4 4 7-8" fill="none" stroke="#7cf0ed" stroke-width="2"/>
+    </g>
+    <g>
+      <rect x="929" y="541" width="229" height="60" rx="13" class="card"/>
+      <rect x="945" y="555" width="31" height="31" rx="8" fill="#233d7b"/>
+      <path d="M951 579v-8h5v8m3 0v-15h5v15m3 0v-21h5v21" fill="none" stroke="#bcd5ff" stroke-width="2" stroke-linecap="round"/>
+      <text x="987" y="566" class="bright" font-size="15" font-weight="650">Reports delivered</text>
+      <text x="987" y="586" class="muted" font-size="12">Progress summarized</text>
+      <circle cx="1138" cy="571" r="10" fill="#153f50" stroke="#39c6d7" stroke-width="2"/>
+      <path d="m1133 571 4 4 7-8" fill="none" stroke="#7cf0ed" stroke-width="2"/>
+    </g>
+  </g>
+</svg>
