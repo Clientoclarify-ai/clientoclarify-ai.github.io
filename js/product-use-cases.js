@@ -184,6 +184,7 @@
         fields.source.textContent = details.source || "";
         fields.source.hidden = !details.source;
         if (!dialog.open) dialog.showModal();
+        dialog.scrollTop = 0;
     };
 
     document.querySelectorAll(".use-case-open").forEach((button) => {
@@ -192,7 +193,9 @@
         button.addEventListener("click", () => showCase(key));
     });
 
-    dialog.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
+    dialog.querySelectorAll(".dialog-close, .dialog-close-bottom").forEach((button) => {
+        button.addEventListener("click", () => dialog.close());
+    });
     dialog.addEventListener("click", (event) => {
         if (event.target === dialog) dialog.close();
     });
