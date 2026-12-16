@@ -235,6 +235,7 @@
                         <button class="use-case-open" type="button" data-use-case="banking" aria-haspopup="dialog" aria-controls="use-case-dialog">View problem, solution &amp; impact <i class="fas fa-arrow-right ms-1" aria-hidden="true"></i></button>
                     </div>
                     <div class="col-lg-7 flow-panel">
+                        <img class="banking-use-case-illustration" src="img/use-cases/banking-customer-journey.svg" alt="Incoming and outgoing transactions connected through a customer record" loading="lazy">
                         <p class="flow-label">ILLUSTRATIVE CUSTOMER DATA LINEAGE</p>
                         <div class="lineage-flow" aria-label="Cash-in event flows through customer and account records to cash-out event and governed insight">
                             <div class="flow-step"><span class="flow-icon"><i class="fas fa-arrow-down" aria-hidden="true"></i></span><strong>Cash-in</strong><small>Branch · ATM · transfer</small></div>
@@ -280,7 +281,15 @@
                     </article>
                 </div>
             </div>
-            <p class="use-case-disclaimer mt-4 mb-0">Use cases are illustrative. Specific workflows, integrations, and controls are defined with each organization.</p>
+            <section class="reliance-use-cases mt-5" aria-labelledby="reliance-use-cases-title">
+                <div class="section-heading text-center mx-auto mb-5">
+                    <span class="eyebrow">Reliance Matrix · 28 business problems</span>
+                    <h2 class="display-6 mt-3 mb-3" id="reliance-use-cases-title">More ways to apply AI and automation</h2>
+                    <p class="text-muted mb-0">Explore illustrative business problems, proposed workflows, review-effort scenarios, and expected operational impact.</p>
+                </div>
+                <div id="reliance-use-case-groups"></div>
+            </section>
+            <p class="use-case-disclaimer mt-4 mb-0">All 28 Reliance Matrix scenarios and review-time estimates are illustrative planning figures—not measured Reliance Matrix, ClientoClarify.AI, or customer results. They assume a suitably scoped workflow, usable data, and continued human review. Validate actual effort and outcomes against your own baseline in a pilot.</p>
         </div>
     </section>
     <!-- Use Cases End -->
@@ -317,7 +326,8 @@
                 </div>
             </section>
         </div>
-        <p class="dialog-disclaimer">Illustrative planning figures only—not measured ClientoClarify.AI or customer results. Actual review time and business impact depend on workflow, data quality, controls, and human review. Validate against your own baseline in a pilot.</p>
+        <p class="dialog-source" id="use-case-dialog-source" hidden></p>
+        <p class="dialog-disclaimer">Illustrative planning figures only—not measured Reliance Matrix, ClientoClarify.AI, or customer results. Actual review time and business impact depend on workflow, data quality, controls, and human review. Validate against your own baseline in a pilot.</p>
         <a class="btn btn-primary dialog-cta" href="contact.html">Discuss this use case <i class="fas fa-arrow-right ms-2" aria-hidden="true"></i></a>
     </dialog>
 
