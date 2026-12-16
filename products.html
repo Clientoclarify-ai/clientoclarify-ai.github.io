@@ -232,6 +232,7 @@
                             <li>Trace each insight back to its source and transformation</li>
                             <li>Give operations teams a clearer customer-level view</li>
                         </ul>
+                        <button class="use-case-open" type="button" data-use-case="banking" aria-haspopup="dialog" aria-controls="use-case-dialog">View problem, solution &amp; impact <i class="fas fa-arrow-right ms-1" aria-hidden="true"></i></button>
                     </div>
                     <div class="col-lg-7 flow-panel">
                         <p class="flow-label">ILLUSTRATIVE CUSTOMER DATA LINEAGE</p>
@@ -255,6 +256,7 @@
                         <h3>Support policy and claims operations</h3>
                         <p>Use AI agents to classify incoming documents, summarize a claim or service request, and route the next step to the right team for review.</p>
                         <p class="use-case-outcome"><strong>Designed for:</strong> faster triage, consistent handoffs, and human oversight at decision points.</p>
+                        <button class="use-case-open" type="button" data-use-case="insurance" aria-haspopup="dialog" aria-controls="use-case-dialog">View problem, solution &amp; impact <i class="fas fa-arrow-right ms-1" aria-hidden="true"></i></button>
                     </article>
                 </div>
                 <div class="col-lg-4">
@@ -264,15 +266,17 @@
                         <h3>Assess value across payments and debt</h3>
                         <p>Evaluate responsible monetization opportunities across payment and money flows, deposits, and debt portfolios. Model repayment behavior and lending scenarios using governed data.</p>
                         <p class="use-case-outcome"><strong>Designed for:</strong> evidence-based decisions with suitability, privacy, and risk controls built in.</p>
+                        <button class="use-case-open" type="button" data-use-case="monetization" aria-haspopup="dialog" aria-controls="use-case-dialog">View problem, solution &amp; impact <i class="fas fa-arrow-right ms-1" aria-hidden="true"></i></button>
                     </article>
                 </div>
                 <div class="col-lg-4">
-                    <article class="use-case-card h-100">
+                    <article id="governance-use-case" class="use-case-card h-100">
                         <div class="use-case-icon"><i class="fas fa-balance-scale" aria-hidden="true"></i></div>
                         <span class="card-kicker">FOUNDATION · DATA GOVERNANCE</span>
                         <h3>Make trusted data a product pillar</h3>
                         <p>Establish clear ownership, quality checks, lineage, access policies, and audit trails across analytics and AI workflows.</p>
                         <p class="use-case-outcome"><strong>Designed for:</strong> accountable data use from source systems through business outcomes.</p>
+                        <button class="use-case-open" type="button" data-use-case="governance" aria-haspopup="dialog" aria-controls="use-case-dialog">View problem, solution &amp; impact <i class="fas fa-arrow-right ms-1" aria-hidden="true"></i></button>
                     </article>
                 </div>
             </div>
@@ -280,6 +284,42 @@
         </div>
     </section>
     <!-- Use Cases End -->
+
+    <dialog class="use-case-dialog" id="use-case-dialog" aria-labelledby="use-case-dialog-title">
+        <div class="dialog-header">
+            <p class="dialog-eyebrow">Illustrative use case · planning scenario</p>
+            <button class="dialog-close" type="button" aria-label="Close use case details">&times;</button>
+        </div>
+        <h2 id="use-case-dialog-title"></h2>
+        <p class="dialog-summary" id="use-case-dialog-summary"></p>
+        <div class="dialog-details">
+            <section class="dialog-detail">
+                <h3>Problem statement</h3>
+                <p id="use-case-dialog-problem"></p>
+            </section>
+            <section class="dialog-detail">
+                <h3>Proposed solution</h3>
+                <p id="use-case-dialog-solution"></p>
+            </section>
+            <section class="dialog-detail dialog-effort">
+                <h3>Review effort · per item</h3>
+                <div class="effort-comparison">
+                    <div><span>Before · manual review</span><strong id="use-case-effort-before"></strong></div>
+                    <div><span>After · AI-assisted review</span><strong id="use-case-effort-after"></strong></div>
+                </div>
+                <p class="effort-saving" id="use-case-effort-saving"></p>
+            </section>
+            <section class="dialog-detail dialog-impact">
+                <h3>Business impact · before &amp; after</h3>
+                <div class="impact-comparison">
+                    <div><span>Before</span><p id="use-case-impact-before"></p></div>
+                    <div><span>After</span><p id="use-case-impact-after"></p></div>
+                </div>
+            </section>
+        </div>
+        <p class="dialog-disclaimer">Illustrative planning figures only—not measured ClientoClarify.AI or customer results. Actual review time and business impact depend on workflow, data quality, controls, and human review. Validate against your own baseline in a pilot.</p>
+        <a class="btn btn-primary dialog-cta" href="contact.html">Discuss this use case <i class="fas fa-arrow-right ms-2" aria-hidden="true"></i></a>
+    </dialog>
 
 
     <!-- Newsletter Start -->
@@ -312,9 +352,9 @@
             <div class="row g-5">
                 <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.1s">
                     <a href="index.html" class="d-inline-block mb-3">
-                        <h1 class="text-white">C2C AI<span class="text-primary">.</span>World</h1>
+                        <h1 class="text-white">ClientoClarify<span class="text-primary">.AI</span></h1>
                     </a>
-                    <p class="mb-0">AI-driven automation</p>
+                    <p class="mb-0">C2C AI.World · Practical AI for business</p>
                 </div>
                 <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.3s">
                     <h5 class="text-white mb-4">Get In Touch</h5>
@@ -354,7 +394,7 @@
             <div class="copyright">
                 <div class="row">
                     <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                        &copy; <a class="border-bottom" href="#">ClientoClarify.AI Pvt Ltd</a>, All Right Reserved. Designed By <a class="border-bottom" href="#">CleintoClarify.com</a>
+                        &copy; <a class="border-bottom" href="index.html">ClientoClarify.AI</a>. All rights reserved.
                     </div>
                     <div class="col-md-6 text-center text-md-end">
                         <div class="footer-menu">
@@ -386,6 +426,7 @@
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
+    <script src="js/product-use-cases.js"></script>
 </body>
 
 </html>
