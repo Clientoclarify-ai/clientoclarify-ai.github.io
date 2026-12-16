@@ -39,6 +39,63 @@
     flex-direction: column;
 }
 
+.reliance-use-case-group + .reliance-use-case-group {
+    margin-top: 3.5rem;
+}
+
+.reliance-use-case-group h3 {
+    margin-bottom: 1.25rem;
+    color: var(--dark);
+    font-size: 1.35rem;
+}
+
+.reliance-use-case-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.reliance-use-case-image {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    background: #edf5ff;
+}
+
+.reliance-use-case-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+
+.reliance-use-case-content h4 {
+    margin: 0 0 .75rem;
+    color: var(--dark);
+    font-size: 1.15rem;
+    line-height: 1.4;
+}
+
+.reliance-use-case-effort {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+    margin: 0 0 1rem;
+}
+
+.reliance-use-case-effort span {
+    padding: .3rem .55rem;
+    border-radius: 50rem;
+    color: #43546a;
+    background: #f1f5fa;
+    font-size: .75rem;
+    font-weight: 600;
+}
+
+.reliance-use-case-content .use-case-open {
+    margin-top: auto;
+}
+
 .use-case-card .use-case-outcome {
     margin-bottom: 1.5rem;
 }
@@ -216,6 +273,14 @@
     line-height: 1.6;
 }
 
+.dialog-source {
+    padding-top: .75rem;
+    margin: .75rem 0 0;
+    border-top: 1px solid #e5ebf2;
+    color: #647084;
+    font-size: .76rem;
+}
+
 .dialog-cta {
     display: inline-flex;
     align-items: center;
@@ -313,6 +378,14 @@
     justify-content: center;
     padding: clamp(1.5rem, 4vw, 3rem);
     background: #f4f7fe;
+}
+
+.banking-use-case-illustration {
+    display: block;
+    width: 100%;
+    max-height: 145px;
+    margin: 0 auto 1.25rem;
+    object-fit: contain;
 }
 
 .flow-label {
